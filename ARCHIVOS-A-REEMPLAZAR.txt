@@ -1,0 +1,26 @@
+ARCHIVOS Y CONTENIDOS PENDIENTES DE CONFIRMACIÓN
+=================================================
+
+1. Menú y precios:
+   Editar los textos de menu.html con el menú oficial, precios e ingredientes actualizados.
+
+2. Fotografías reales:
+   Ya se integró una selección real en assets/images/real-*.webp. Puede ampliarse o sustituirse con material original en mayor resolución.
+
+3. Horarios:
+   Añadir horarios confirmados en index.html y en el JSON-LD del <head>.
+
+4. Pedidos/WhatsApp:
+   Cambiar los enlaces telefónicos de los CTA por el enlace oficial de pedidos.
+
+5. Dominio:
+   Si el dominio definitivo no es hazlosimplerd.net, reemplazarlo en index.html, menu.html, robots.txt y sitemap.xml.
+
+6. Dirección:
+   Confirmar Calle Dr. Arturo Grullón #4 antes de la publicación definitiva.
+
+7. Hero de La Toyosa:
+   El vídeo real está integrado como panel editorial rectangular con control por scroll. Para mejorar nitidez, sustituir los MP4 conservando los mismos nombres.
+
+8. Derechos y fuentes:
+   Revisar MEDIA-SOURCES.md y conservar por escrito la autorización de uso antes de publicar comercialmente.

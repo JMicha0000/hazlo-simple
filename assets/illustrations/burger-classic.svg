@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7448"/><stop offset="1" stop-color="#ff2f66"/></linearGradient>
+    <linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd87a"/><stop offset="1" stop-color="#e78b28"/></linearGradient>
+    <linearGradient id="meat" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#71391e"/><stop offset="1" stop-color="#31130a"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#301106" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="800" height="800" rx="90" fill="url(#bg)"/>
+  <g opacity=".2" fill="#fff"><circle cx="110" cy="130" r="15"/><circle cx="690" cy="165" r="10"/><circle cx="650" cy="650" r="18"/><path d="M92 615l38 22-38 22-38-22z"/></g>
+  <g filter="url(#shadow)" transform="translate(84 148)">
+    <path d="M72 178C87 74 186 0 316 0s229 74 244 178c3 20-10 36-30 36H102c-20 0-33-16-30-36z" fill="url(#bun)"/>
+    <g fill="#fff3c5" opacity=".95"><ellipse cx="198" cy="71" rx="12" ry="5" transform="rotate(-24 198 71)"/><ellipse cx="294" cy="43" rx="12" ry="5" transform="rotate(18 294 43)"/><ellipse cx="390" cy="68" rx="12" ry="5" transform="rotate(-17 390 68)"/><ellipse cx="464" cy="111" rx="12" ry="5" transform="rotate(26 464 111)"/><ellipse cx="147" cy="124" rx="12" ry="5" transform="rotate(13 147 124)"/></g>
+    <path d="M87 230c56-31 107-31 154 0 48 31 96 31 144 0 48-31 97-31 148 0v65H87z" fill="#25a95d"/>
+    <path d="M95 271c69-31 138-31 207 0 69 31 138 31 207 0l-21 62H116z" fill="#f6f1dc"/>
+    <path d="M96 330h425c24 0 39 21 30 43-11 28-40 49-78 55-104 16-210 16-317 0-38-6-66-27-77-55-8-22 7-43 30-43z" fill="url(#meat)"/>
+    <path d="M105 412h420l-36 71H141z" fill="#ffd41f"/>
+    <path d="M89 468h448c25 0 42 23 32 46-15 34-49 57-89 57H146c-40 0-74-23-89-57-10-23 7-46 32-46z" fill="url(#bun)"/>
+    <ellipse cx="316" cy="570" rx="236" ry="29" fill="#9c4d1b" opacity=".16"/>
+  </g>
+</svg>
